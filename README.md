@@ -2,10 +2,10 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/sunxi123987/makefun-recipe-1206/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 [![reward](https://make.fun/badge/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3/sunxi123987/makefun-recipe-1206/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 
-# makefun-recipe-1206
+# One Perfect Dish: The Indonesian Recipe
 
-Entry for the make.fun bounty [One Perfect Dish: The Indonesian Recipe Bounty](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3).
+Built for the [make.fun One Perfect Dish bounty](https://make.fun/bounty/u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3)
 
-`main.py` writes one concrete Indonesian recipe — Beef Rendang from West Sumatra (serves 4), with gram/millilitre amounts and step-by-step method — to `/output/entry.txt`. The output is fully deterministic: identical bytes on every run. The recipe is 948 characters, within the 1–1000 character gate.
+This entry is a single Python script with one job: run it and it writes a complete West Sumatran Beef Rendang recipe to `/output/entry.txt`. It serves 4, every ingredient is weighed in grams and millilitres, and every step is timed and ordered so a home cook can follow it from first chop to final simmer without guessing. The whole thing reads in one go — 948 characters — and it is written to make you want to start cooking the moment you finish reading. The output is byte-for-byte identical on every run.
 
 Run: `python3 main.py`
