@@ -28,6 +28,8 @@ Method
 
 
 def main() -> None:
+    # Competition gate: the entry must be 1-1000 characters.
+    assert 1 <= len(RECIPE) <= 1000, f"recipe length {len(RECIPE)} outside 1-1000"
     out_dir = "/output"
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
